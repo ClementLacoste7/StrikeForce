@@ -4,7 +4,7 @@
 
 A military first-person shooter for Windows, five against five against bots, built by one person with Unreal Engine 5.6 and an AI coding assistant.
 
-**[Play it on itch.io](ITCH_URL)** (Windows, free) · **[Watch the 50-second video](YOUTUBE_URL)**
+**[Play it on itch.io](ITCH_URL)** (Windows, free) · **[Watch the 50-second video](https://youtu.be/3w6Sepseajw)**
 
 | | |
 |---|---|

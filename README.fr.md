@@ -4,7 +4,7 @@
 
 Un FPS militaire pour Windows, cinq contre cinq contre des bots, fait par une seule personne avec Unreal Engine 5.6 et un assistant de programmation par IA.
 
-**[Jouer, sur itch.io](ITCH_URL)** (Windows, gratuit) · **[La vidéo de 50 secondes](YOUTUBE_URL)**
+**[Jouer, sur itch.io](ITCH_URL)** (Windows, gratuit) · **[La vidéo de 50 secondes](https://youtu.be/3w6Sepseajw)**
 
 | | |
 |---|---|
