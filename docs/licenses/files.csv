@@ -1,0 +1,867 @@
+path,category,what,source,licence,lot,public
+.gitattributes,1,Configuration du projet,Projet,Propriété du projet,Lots 1 à 10,oui
+.gitignore,1,Configuration du projet,Projet,Propriété du projet,Lots 1 à 10,oui
+.vsconfig,1,Configuration du projet,Projet,Propriété du projet,création du projet,oui
+PROJECT_RULES.md,1,Règles de travail du projet,Projet,Propriété du projet,Lots 1 à 10,"oui, sous docs/PROJECT_RULES.md"
+Config/DefaultEditor.ini,1,Réglages de l'éditeur,Projet,Propriété du projet,création du projet,"non, réglages locaux"
+Config/DefaultEditorPerProjectUserSettings.ini,1,Réglages de l'éditeur,Projet,Propriété du projet,création du projet,"non, réglages locaux"
+Config/DefaultEngine.ini,1,Configuration du projet,Projet,Propriété du projet,création du projet,oui
+Config/DefaultGame.ini,1,Configuration du projet,Projet,Propriété du projet,création du projet,oui
+Config/DefaultInput.ini,1,Configuration du projet,Projet,Propriété du projet,création du projet,oui
+Config/DefaultScalability.ini,1,Configuration du projet,Projet,Propriété du projet,Lot 21,oui
+Docs/AI.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/ASSETS_A_RECUPERER.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 21,oui
+Docs/A_FAIRE.md,1,"Étapes de publication laissées à l'auteur (comptes, commandes à lancer)",Projet,Propriété du projet,Lot 25,"non, étapes privées de l'auteur"
+Docs/Audio.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 1 à 10,oui
+Docs/AutoPlay.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 22,oui
+Docs/CREDITS.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/Domination.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 21,oui
+Docs/FPAnimation.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 1 à 10,oui
+Docs/LICENSES_AUDIT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 25,oui
+Docs/LOT11_IMPLEMENTATION_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/pistol_reload_mid.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/rifle_ads.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/rifle_look_down.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/settings_tab_0.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_ads.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_ads_fire.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_hip_fire.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_hip_idle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_look_down.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_look_up.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_lower_mid.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_raise_mid.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_reload_1_2s.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_reload_2_2s.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_reload_sequence.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_slide.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/smg_sprint.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_aim_in_mid.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_bolt.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_bolt_sequence.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_equip_mid.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_hip_idle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_look_down.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_look_up.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_reload.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_reload_sequence.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_scope_x4.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT11_captures/sr96_scope_x7.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_VISUAL_OVERHAUL_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/01_01_warehouse_from_west_door.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/02_02_warehouse_south_aisle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/03_06_from_mezzanine.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/04_08_left_lane_inner.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/05_09_left_lane_outer.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/06_10_right_lane_yard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/07_12_pipe_yard_corner.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/08_14_warehouse_east_half.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/09_15_overview.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/10_19_spawn_team1.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/11_03_warehouse_racks.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/12_21_right_lane_from_east.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/13_bot_closeup_front.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/14_bot_closeup_three_quarter.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/15_bot_closeup_group.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/16_bots_warehouse.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/17_bots_left_outer_ads_far.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/18_bots_pipe_yard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/19_player_body_front.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/20_player_body_back.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/21_fp_rifle_look_down.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT12_captures/22_fp_smg.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_UI_UX_OVERHAUL_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/01_compare_main_menu.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/02_compare_settings_controls.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/03_compare_settings_gameplay.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/04_compare_settings_graphics.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/05_compare_settings_audio.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/06_compare_pause.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/07_compare_hud_rifle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/08_compare_hud_smg_reload.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/09_compare_hud_sr96_scope.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/10_compare_hud_damage.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/11_compare_hud_kill_feed.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/12_compare_match_end.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/13_after_credits.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/14_after_settings_graphics_pending.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/15_after_scoreboard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/16_after_hud_critical_health.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/17_after_hud_pistol.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/18_after_hud_weapon_switch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/19_after_720p_main_menu.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/20_after_720p_settings_controls.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/21_after_720p_scoreboard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT13_captures/22_after_720p_match_end.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_MENU_GAMEFLOW_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/01_menu_main.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/02_menu_credits.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/03_setup_default.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/04_setup_deathmatch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/05_setup_team_deathmatch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/06_loading.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/07_hud_rifle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/08_hud_pistol.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/09_hud_smg.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/10_hud_sr96.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/11_hud_sr96_scope.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/12_hud_deathmatch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/13_scoreboard_team_deathmatch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/14_scoreboard_deathmatch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/15_settings_graphics.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/16_settings_audio.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/17_settings_controls.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/18_settings_gameplay.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/19_end_victory_team_deathmatch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/20_end_victory_deathmatch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/21_end_defeat_deathmatch.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/22_menu_after_defeat.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/23_menu_next_match.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/24_720p_menu_main.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/25_720p_setup.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/26_720p_settings_controls.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/27_compare_lot13_menu.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/28_compare_lot13_settings.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/29_compare_lot13_hud.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/30_compare_lot13_scoreboard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/31_compare_lot13_match_end.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/32_compare_reference_menu.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/33_compare_reference_hud.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/34_compare_reference_settings.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT14_captures/35_compare_reference_scoreboard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_MAP_RECONSTRUCTION_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/01_overview_map.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/02_overview_ingame.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/03_topdown.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/04_zoneA_quarry_pit.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/05_zoneA_crane.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/06_zoneB_processing.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/07_zoneB_conveyor.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/08_zoneC_logistics.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/09_zoneD_maintenance.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/10_spawn_view.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/11_close_quarters_alley.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/12_long_sightline.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/13_sr96_scope.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/14_interior_shed.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/15_interior_shed_wide.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/16_exterior_plant.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/17_exterior_quarry_north.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/18_bots_fight_25s.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/19_bots_fight_45s.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/20_menu_1080p.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/21_menu_5_4.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/22_menu_settings_music.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/23_setup_two_maps.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/24_loading_quarry.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/25_compare_menu_lot14_lot15.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT15_captures/26_compare_industrial_quarry.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_GAMEPLAY_OVERHAUL_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/01_overview_editor.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/02_topdown_editor.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/03_overview_ingame.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/04_lane_a_quarry.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/05_lane_b_processing.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/06_lane_c_yard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/07_spawn_south_courtyard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/08_spawn_exit_baffle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/09_ops_post.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/10_ops_post_stair.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/11_window_usable.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/12_roof_accessible.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/13_covers_lane_a.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/14_covers_lane_b.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/15_covers_lane_c.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/16_bots_moving_b.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/17_bots_moving_c.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/18_class_assault.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/19_class_scout.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/20_class_sniper.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/21_hud_rifle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/22_hud_pistol.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/23_hud_sr96.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/24_headshot_zoom.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/25_death_screen_headshot.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/26_bullet_in_flight.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/27_bullet_in_flight_2.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/28_graphics_ultra.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/29_fps_counter.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/30_fps_counter_zoom.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/31_graphics_faible_vs_ultra.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT16_captures/32_graphics_moyen_vs_eleve.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT17_OPERATORS_WEAPONS_LOCOMOTION_AI_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_FINAL_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/01_r3_overview.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/02_r3_topdown.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/03_r3_lanes.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/04_r3_buildings.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/05_r3_ingame_floors.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/06_r3_limits.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/08_dynamic_spawn.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/09_weapons_materials_hip.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/10_weapons_ads_center.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/11_weapons_before_after.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/12_weapons_states.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/13_hit_reactions.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/14_impacts_surfaces.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/15_hud_damage_indicator.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/16_bots_by_difficulty.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/17_bots_cover.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/18_ai_stats.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/19_performance.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/20_locomotion.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT18_captures/21_menu_non_regression.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lots 11 à 19,oui
+Docs/LOT20_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase2_lumiere_01_Overview_SW.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase2_lumiere_13_In_Barracks.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase2_lumiere_15_In_Garage.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase2_lumiere_16_LaneB_Backlit.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase2_lumiere_17_LaneC_Street.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase2_lumiere_p2_lane_c_yard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase2_lumiere_p3_lane_a_plateau.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase2_lumiere_p7_barracks_room.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_02_Overview_NE.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_07_Center.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_09_Barracks.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_12_Crusher.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_13_In_Barracks.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_17_LaneC_Street.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_p1_lane_b_from_base.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_p2_lane_c_yard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_p7_barracks_room.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase3_decor_p8_command_post_door.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_impacts_par_surface.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_marqueurs.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_mur_apres_rafale.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_tir_AK47.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_tir_AKS.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_tir_Pistol.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_tir_Rifle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_tir_SMG.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_tir_SR96.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase4_tracante.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase5_arme_sans_et_avec_appoint.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase5_etats_arme.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase5_etats_deplacement.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase6_bots_en_combat.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase7_barre_du_haut_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase7_hud_munitions_et_rechargement.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase7_hud_sous_le_feu_et_elimination.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase8_depart_et_final_01_Overview_SW.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase8_depart_et_final_04_Lane_A.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase8_depart_et_final_05_Lane_B.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase8_depart_et_final_06_Lane_C.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase8_depart_et_final_09_Barracks.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT20_captures/phase8_depart_et_final_12_Crusher.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 20,oui
+Docs/LOT21_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_contre_jour_Rifle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_hanche_AK47.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_hanche_AKS.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_hanche_Pistol.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_hanche_Rifle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_hanche_SMG.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_hanche_SR96.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_piece_SMG.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_rechargement_SMG.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_sprint_Rifle.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_sprint_SR96.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase1_visee_SR96.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_etalonnage_Industrial.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_etalonnage_R3.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_01_OverSW.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_04_Lane_A.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_07_Center.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_16_LaneB_Backlit.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_17_LaneC_Street.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_19_LaneA_Eye.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_p1_lane_b_from_base.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_p2_lane_c_yard.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_p5_rim_overlook.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_image_p6_lane_b_backlit.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase2_plan_des_couches_du_sol.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_05_Lane_B.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_09_Barracks.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_10_Garage.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_11_Tower.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_12_Crusher.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_13_In_Barracks.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_14_In_TowerUp.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_17_LaneC_Street.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_19_LaneA_Eye.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_carte_p1_lane_b_from_base.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase3_pieces_modelisees.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_01_arme_avec_accessoires.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_02_elimination_et_experience.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_03_assistance.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_04_serie_de_3_drone_pret.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_05_drone_sur_la_boussole.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_06_serie_de_5_frappe_prete.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_07_frappe_aerienne.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_08_apres_la_frappe.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_09_killcam.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_10_ecran_de_mort.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase4_11_fin_de_match.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_00_premier_essai_banniere_trop_petite.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_01_domination_debut.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_02_capture_en_cours.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_03_drapeau_pris.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_04_bots_sur_le_drapeau_A.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_05_bots_sur_le_drapeau_C.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_06_fin_de_match.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_07_ecran_de_configuration.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_08_domination_sur_R3.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase5_09_domination_sur_Industrial.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase7_piece_14_In_TowerUp.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase7_piece_15_In_Garage.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase7_piece_18_In_CrusherUp.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase7_sprint_AK47.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase7_sprint_AKS.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase7_tour_final_a.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase7_tour_final_b.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT21_captures/phase7_tour_final_c.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 21,oui
+Docs/LOT22_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/avant_apres_R4_batiments.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/avant_apres_R4_interieurs.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase10_paquet_dockside.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase10_shipping_dockside.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase1_reference_R4_depart.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase2_match_automatique.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_AK47_accessoires.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_accessoires_modeles.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_armes_hanche_et_visee.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_armurerie_configuration_scene.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_fusil_porte_par_un_bot.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_fusil_silencieux_inspection.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_fusil_viseur_holographique.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_icone_pistolet.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase3_pistolet.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase4_drone_arme.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase4_frappe_et_drone.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase4_killcam_et_fin_de_match.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase4_modeles_avion_bombe_drone.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase5_R4_facades_a.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase5_R4_facades_b.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase5_interieurs.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase5_kit_modele.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase5_relief_de_pres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase5_toits.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase5_usure_interieure.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase5_vitrages.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase6_animations_bots.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase6_armes_portees.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase6_gilets_sans_ecusson.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase7_dockside_a.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase7_dockside_b.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase7_dockside_en_jeu.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase7_pieces_modelees.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase8_fin_de_match_tableau.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase8_introduction_de_match.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase9_R4_final_a.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT22_captures/phase9_R4_final_en_jeu.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 22,oui
+Docs/LOT23_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/dockside_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/dockside_ciel_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/dockside_coque_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/dockside_coque_projecteurs.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/dockside_eclair_ciel.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/dockside_lueur_horizon.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/douilles.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/drapeau_dockside_vu_de_dessus.gif,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/drapeau_dockside_vu_de_dessus.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/drapeau_r4_vu_de_dessus.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/drone.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/eau_normales_couche1.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/eclaboussure_anneau.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/herbe_r4.gif,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/herbe_r4.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/impact_metal_etincelles.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/impact_mur_poussiere.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/impact_sol_r4.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/magazine_reload.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_coque_2m_ralenti.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_coque_6m_ralenti.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_debut_de_match_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_depuis_fenetre_bureaux.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_joueur_en_marche.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_paquet_shipping.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_regard_bas.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_regard_haut.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_vitesse_reelle_tsr.gif,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/pluie_vitesse_reelle_tsr.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/r4_etage_poste_et_plafond.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/r4_interiors_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/r4_pied_de_mur_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/r4_tole_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT23_captures/tracante.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 23,oui
+Docs/LOT24_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 24,oui
+Docs/LOT24_captures/dockside_coque_et_vue_d_ensemble.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/LOT24_captures/dockside_poste_de_garde_a_etage.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/LOT24_captures/fusil_a_pompe_rechargement_avant_apres.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/LOT25_REPORT.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 25,oui
+Docs/Maps/Dockside.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 22,oui
+Docs/Maps/Industrial.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 1 à 10,oui
+Docs/Maps/QuarryOutpost.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/Maps/Varnovo.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 24,oui
+Docs/Media/README.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 24,oui
+Docs/Media/clip_dockside_nuit.mp4,1,"Vidéo du jeu, son avec des ondes de la catégorie 4 avant le Lot 25",Tools/Automation/film_match.ps1,Propriété du projet,Lot 24,"non, vidéo"
+Docs/Media/clip_r4_domination_mitrailleuse.mp4,1,"Vidéo du jeu, son avec des ondes de la catégorie 4 avant le Lot 25",Tools/Automation/film_match.ps1,Propriété du projet,Lot 24,"non, vidéo"
+Docs/Media/clip_varnovo_fusil_a_pompe.mp4,1,"Vidéo du jeu, son avec des ondes de la catégorie 4 avant le Lot 25",Tools/Automation/film_match.ps1,Propriété du projet,Lot 24,"non, vidéo"
+Docs/Media/gif_dockside_visee.gif,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/gif_r4_mitrailleuse.gif,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/gif_varnovo_fusil_a_pompe.gif,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/01_r4_vue_d_ensemble.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/02_r4_centre_combat.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/03_r4_rue_du_poste_de_commandement.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 25,oui
+Docs/Media/images/04_r4_mitrailleuse_visee.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/05_dockside_vue_d_ensemble.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/06_dockside_quai_sous_les_grues.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 25,oui
+Docs/Media/images/07_dockside_quai_sous_la_pluie.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/08_dockside_visee_holographique.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/09_varnovo_rue_commercante.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/10_varnovo_drapeau_a.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 25,oui
+Docs/Media/images/11_varnovo_fusil_a_pompe.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 24,oui
+Docs/Media/images/12_varnovo_cour_sous_la_neige.jpg,1,Capture du jeu,Sondes et films du jeu,Propriété du projet,Lot 25,oui
+Docs/Media/strike_force_montage.mp4,1,"Vidéo du jeu, son avec des ondes de la catégorie 4 avant le Lot 25",Tools/Automation/film_match.ps1,Propriété du projet,Lot 24,"non, vidéo"
+Docs/PlayerControls.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 1 à 10,oui
+Docs/Progression.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 21,oui
+Docs/REVUE_MEGASCAN_ET_R4.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 11 à 19,oui
+Docs/WeaponSystem.md,1,Documentation et rapports de lots,Projet,Propriété du projet,Lots 1 à 10,oui
+Docs/licenses/assets.csv,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 25,oui
+Docs/licenses/files.csv,1,Documentation et rapports de lots,Projet,Propriété du projet,Lot 25,oui
+Source/StrikeForce.Target.cs,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Audio/AnimNotify_StrikeForceFootstep.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/AnimNotify_StrikeForceFootstep.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceAnnouncer.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Audio/StrikeForceAnnouncer.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Audio/StrikeForceAudioEditorLibrary.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceAudioEditorLibrary.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceAudioSettings.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceAudioSubsystem.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceAudioSubsystem.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceAudioTestLibrary.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceAudioTestLibrary.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceFootstepComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Audio/StrikeForceFootstepComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Settings/StrikeForceLookSettings.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Settings/StrikeForceLookSettings.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Settings/StrikeForceUserSettings.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Settings/StrikeForceUserSettings.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/StrikeForce.Build.cs,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForce.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForce.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForceCameraManager.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForceCameraManager.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForceCharacter.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForceCharacter.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForceContentCheck.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 25,oui
+Source/StrikeForce/StrikeForceContentCheck.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 25,oui
+Source/StrikeForce/StrikeForceGameMode.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForceGameMode.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForcePlayerController.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/StrikeForcePlayerController.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Horror/HorrorCharacter.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Horror/HorrorCharacter.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Horror/HorrorGameMode.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Horror/HorrorGameMode.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Horror/HorrorPlayerController.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Horror/HorrorPlayerController.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Horror/UI/HorrorUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Horror/UI/HorrorUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/AI/EnvQueryContext_Target.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/AI/EnvQueryContext_Target.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterAIController.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterAIController.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterAITactics.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterNPC.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterNPC.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterSquadSubsystem.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterSquadSubsystem.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterStateTreeUtility.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/AI/ShooterStateTreeUtility.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterAnimationEditorLibrary.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterAnimationEditorLibrary.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterFPAnimSet.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterFPArmsAnimInstance.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterFPArmsAnimInstance.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterHitReactionComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterHitReactionComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterTPTraversalAnimInstance.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/Animation/ShooterTPTraversalAnimInstance.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterAirstrike.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Variant_Shooter/ShooterAirstrike.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Variant_Shooter/ShooterAutoPlayComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterAutoPlayComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterBalanceData.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterBalanceData.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterCharacter.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/ShooterCharacter.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/ShooterCharacterMovementComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/ShooterCharacterMovementComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/ShooterDrone.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterDrone.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterFlag.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Variant_Shooter/ShooterFlag.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Variant_Shooter/ShooterGameMode.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/ShooterGameMode.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/ShooterGameState.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/ShooterGameState.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/ShooterGlassPane.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterGlassPane.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterMatchTypes.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterMenuGameMode.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/ShooterMenuGameMode.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/ShooterMovementTestLibrary.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/ShooterMovementTestLibrary.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/ShooterOperatorComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterOperatorComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterOperatorData.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterOperatorData.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterPlayerController.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/ShooterPlayerController.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/ShooterProfileSave.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterProfileSave.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterProgression.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Variant_Shooter/ShooterProgression.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 21,oui
+Source/StrikeForce/Variant_Shooter/ShooterReplaySubsystem.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterReplaySubsystem.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterTraversalComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterTraversalComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/ShooterWeather.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/ShooterWeather.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/StrikeForceGameInstance.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/StrikeForceGameInstance.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterArmoryUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterArmoryUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterBulletCounterUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterBulletCounterUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterClassSelectUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterClassSelectUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterCreditsUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 25,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterCreditsUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 25,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMainMenuUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMainMenuUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMatchEndUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMatchEndUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMatchHUD.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMatchHUD.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMatchIntroUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMatchIntroUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMatchSetupUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMatchSetupUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMenuStage.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMenuStage.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMenuUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterMenuUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterOperatorPreview.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterOperatorPreview.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterOperatorSelectUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterOperatorSelectUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterPauseMenuUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterPauseMenuUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterScoreboardUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterScoreboardUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterSettingsUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterSettingsUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterUI.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterUI.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterUIButton.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterUIButton.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterUIStyle.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterUIStyle.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterUITestLibrary.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterUITestLibrary.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterWeaponHUD.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterWeaponHUD.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterWeaponPreview.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/UI/ShooterWeaponPreview.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 22,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterAimComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterAimComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterImpactFX.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterImpactFX.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterMuzzleFlashComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterMuzzleFlashComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterPickup.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterPickup.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterProjectile.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterProjectile.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterProjectilePool.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterProjectilePool.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 11 à 19,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterShellCasing.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterShellCasing.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeapon.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeapon.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeaponDrop.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 24,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeaponDrop.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lot 24,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeaponFeelComponent.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeaponFeelComponent.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeaponHolder.cpp,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeaponHolder.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+Source/StrikeForce/Variant_Shooter/Weapons/ShooterWeaponTypes.h,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",Lots 1 à 10,oui
+Source/StrikeForceEditor.Target.cs,1,Code C++ du jeu (en-tête Epic sur les fichiers venus du gabarit),"Projet, à partir du gabarit First Person","MIT pour le code du projet, contrat d'Epic pour ce qui vient du gabarit",création du projet,oui
+StrikeForce.uproject,1,Configuration du projet,Projet,Propriété du projet,création du projet,oui
+Tools/AssetSetup/blender_lot17_weapon_icons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/blender_lot19_kit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/blender_lot20_kit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/blender_lot21_kit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/AssetSetup/blender_lot22_dock.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/blender_lot22_kit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/blender_lot22_pistol.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/blender_lot22_streaks.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/blender_lot22_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/blender_lot23_kit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/AssetSetup/blender_lot24_town.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/blender_lot24_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/blender_prepare_lot17.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/blender_prepare_lot17_audio.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/check_lot11_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/check_lot11_retarget.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/check_lot12_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/create_fp_animations.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/create_fp_pistol_reload.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/data/menu/T_UI_Map_Dockside.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/data/menu/T_UI_Map_Industrial.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/menu/T_UI_Map_QuarryOutpost.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/menu/T_UI_Map_QuarryOutpostR4.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/data/menu/T_UI_Map_Varnovo.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/data/r4/T_R4_CamoNet_D.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_CamoNet_N.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_ChainLink_D.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_ChainLink_N.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Masks.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_Barracks.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_Checkpoint.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_CommandPost.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_Crusher.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_Danger.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_Fuel.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_MotorPool.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_Restricted.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_Speed.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/r4/T_R4_Sign_Tower.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/data/ui/T_UI_Emblem.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_GradientH.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_GradientV.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Ammo.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Check.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Chevron.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Clock.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Crosshair.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Gamepad.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Gear.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Headset.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Health.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Info.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Keyboard.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Monitor.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Shield.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Skull.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Sliders.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Soldier.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Target.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Trophy.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Icon_Warning.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_MainMenu_Background.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_SlantLeft.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_SlantRight.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Vignette.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Weapon_LMG.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/data/ui/T_UI_Weapon_Pistol.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/data/ui/T_UI_Weapon_Shotgun.png,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/dump_weapon_bones.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/fix_lot20_packed_pbr.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/import_lot13_ui_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/import_lot14_menu_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/import_lot15_map_preview.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/import_lot19_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/import_lot19_map_preview.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/import_lot20_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/import_lot21_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/AssetSetup/import_lot22_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/import_lot22_map_preview.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/import_lot22_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/import_lot24_town.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/import_warehouse.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/lot19_megascan_catalog.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/lot24_blockwork.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/lot24_c25_sight.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/lot24_c28_names.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/lot24_raise_camo_net.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/make_lot20_textures.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/make_lot21_textures.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/AssetSetup/make_lot22_dock_textures.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/make_lot23_cloud_texture.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/AssetSetup/make_lot23_rain_texture.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/AssetSetup/make_lot24_flag_textures.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/make_lot24_town_textures.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/make_lot24_weapon_textures.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/measure_lot22_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/migrate_lot17_als.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/prepare_lot17_textures.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/prepare_lot19_megascan.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/prepare_warehouse_textures.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/retarget_lot11_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/rifle_islands.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/setup_audio.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/setup_audio_sounds.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/setup_lot11_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/setup_lot12_characters.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/setup_lot16_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/setup_lot17_als.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/setup_lot17_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/setup_lot17_stage2.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/setup_lot18_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/setup_lot18_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/setup_lot20_gunfeel.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/AssetSetup/setup_lot21_audio.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/AssetSetup/setup_lot21_modes.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/AssetSetup/setup_lot21_sky.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/AssetSetup/setup_lot21_terrain.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/AssetSetup/setup_lot21_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/AssetSetup/setup_lot22_audio.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/setup_lot22_dock.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/setup_lot22_look.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/setup_lot22_pistol_icon.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/setup_lot22_rifle.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/setup_lot22_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/setup_lot23_magazine.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/AssetSetup/setup_lot23_weather.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/AssetSetup/setup_lot24_camonet.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/setup_lot24_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/setup_lot24_wet_walls.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/AssetSetup/setup_lot25_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/AssetSetup/setup_slide_pose.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/setup_weapon_feel_assets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/ui_art/export_weapon_meshes.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/ui_art/make_ui_art.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/ui_art/pistol_silhouette.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/ui_art/rifle_silhouette.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/AssetSetup/ui_art/weapon_silhouettes.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/AssetSetup/warehouse_catalog.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/AssetSetup/weapon_mounts.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Audio/analyze_lot21_mix.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/Audio/analyze_lot22_mix.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Audio/analyze_match_audio.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Audio/catalog_sonniss.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/Audio/export_lyra_waves.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/Audio/lot21_announcer_lines.json,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/Audio/make_lot21_announcer.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/Audio/make_lot21_steps.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/Audio/prepare_sounds.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/Audio/process_lot21_announcer.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/Audio/render_preview.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/Audio/sound_sources.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/Audio/synth_lot20_gunfeel.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/Audio/synth_lot21_sounds.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/Audio/synth_lot22_sounds.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Audio/synth_lot24_weapons.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/Audio/synth_lot25_sounds.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Audio/synth_weapon_foley.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/Automation/autoplay_sheets.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Automation/capture_match.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/Automation/contact_sheet.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/Automation/film_match.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/Automation/lookdev.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/Automation/lookdev_dock.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Automation/lookdev_town.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/Automation/package_game.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Automation/regression_lot22.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Automation/run_commandlet.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/Automation/run_editor.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Automation/run_package.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Automation/run_probe.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Automation/run_series.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Automation/series_summary.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/MapBuilders/analyze_quarry_kit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/MapBuilders/art_pass_industrial.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/MapBuilders/bank_ramps.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/build_dockside.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/MapBuilders/build_industrial.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/MapBuilders/build_public_demo.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/MapBuilders/build_quarry_outpost.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/MapBuilders/build_quarry_outpost_r2.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/MapBuilders/build_quarry_outpost_r3.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/MapBuilders/build_quarry_outpost_r4.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/MapBuilders/build_varnovo.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/data/industrial_lighting_lot11.json,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/MapBuilders/dump_r4_interiors.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/MapBuilders/dump_r4_near.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/MapBuilders/fix_bands.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_dock_truck.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_door_leaves.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_hidden_boxes.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_junction_boxes.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_nav_height.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_post_signs.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_r4_bank.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_r4_tank_end.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_rocks.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_shutters.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/fix_tyre_walls.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/make_r4_ground_masks.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 21,oui
+Tools/MapBuilders/place_industrial_audio.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 1 à 10,oui
+Tools/MapBuilders/tank_end_guard.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/MapBuilders/visual_pass_industrial.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Publish/audit_licenses.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/check_package.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/clean_import_paths.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/dump_references.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/make_credits.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/make_public_repo.py,1,Outil qui fait le dépôt public à partir du dépôt privé (liste des motifs cherchés),Projet,Propriété du projet,Lot 25,"non, outil du dépôt privé"
+Tools/Publish/make_zip.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/package/LISEZMOI.txt,1,Textes du zip du jeu et de la page itch.io,Projet,Propriété du projet,Lot 25,"non, ils vont dans le zip et sur la page du jeu"
+Tools/Publish/package/itch_page.md,1,Textes du zip du jeu et de la page itch.io,Projet,Propriété du projet,Lot 25,"non, ils vont dans le zip et sur la page du jeu"
+Tools/Publish/public/.gitattributes,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public/.gitignore,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public/LICENSE,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public/README.fr.md,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public/README.md,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public/THIRD_PARTY_NOTICES.md,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public/docs/METHOD.md,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public/docs/licenses/ROBOTO_LICENSE.txt,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public_closure.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public_editor_check.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/public_smoke.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Publish/run_public_smoke.ps1,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Tests/autoplay_metrics.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Tests/before_after.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/Tests/flash_sky.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/Tests/lot11_weapons_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot12_visual_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot13_ui_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot14_flow_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot14_map_preview.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot15_map_preview.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot15_quarry_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot16_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot17_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot18_map_preview.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot18_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot18_read_feel.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot18_weapon_material_audit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot18_weapon_sight_audit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot19_probe.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lots 11 à 19,oui
+Tools/Tests/lot20_collision_audit.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/Tests/lot20_nav_map.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 20,oui
+Tools/Tests/lot24_spot_map.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/Tests/make_lot24_media.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/Tests/make_lot25_media.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 25,oui
+Tools/Tests/make_media.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 24,oui
+Tools/Tests/motion_analyze.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/Tests/objects_growth.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 22,oui
+Tools/Tests/package_rain.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/Tests/profile_table.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/Tests/screen_warning.py,1,Script ou donnée générée par script,Projet,Propriété du projet,Lot 23,oui
+Tools/AssetSetup/data/fp_pistol_reload_source.json,2,Poses tirées d'une animation du gabarit,Epic Games,"Contrat de licence du contenu Epic, pas de distribution en source à des tiers",Lots 1 à 10,non
+Tools/AssetSetup/data/ui/T_UI_Weapon_GrenadeLauncher.png,2,Silhouette tirée d'un modèle des gabarits,Tools/AssetSetup/ui_art,"Contrat de licence du contenu Epic, pas de distribution en source à des tiers",Lots 11 à 19,non
+Tools/AssetSetup/data/ui/T_UI_Weapon_Rifle.png,2,Silhouette tirée d'un modèle des gabarits,Tools/AssetSetup/ui_art,"Contrat de licence du contenu Epic, pas de distribution en source à des tiers",Lots 11 à 19,non
+Tools/AssetSetup/data/ui/T_UI_Weapon_SMG.png,3,Silhouette tirée du modèle d'un pack,Tools/AssetSetup/ui_art,"Licence Fab standard, usage dans un projet, pas de redistribution en source",Lots 11 à 19,non
+Tools/AssetSetup/data/ui/T_UI_Weapon_SR96.png,3,Silhouette tirée du modèle d'un pack,Tools/AssetSetup/ui_art,"Licence Fab standard, usage dans un projet, pas de redistribution en source",Lots 11 à 19,non
+Tools/MapBuilders/data/quarry_base_height.json,3,Hauteurs du sol tirées du maillage SM_Base_Quarry du pack,Quarry Environment (Fab),"Licence Fab standard, usage dans un projet, pas de redistribution en source",Lots 11 à 19,non
+Tools/AssetSetup/data/menu/ImageDeFondMenuPrincipal.png,4,Image de fond du menu,"Image fournie, auteur inconnu","Inconnue, à remplacer ou retirer",Lots 11 à 19,non
+Tools/AssetSetup/data/projectile/9mm Luger.fbx,4,Modèle et textures de la cartouche 9mm Luger,"Fichiers fournis, auteur inconnu","Inconnue, à remplacer ou retirer",Lots 11 à 19,non
+Tools/AssetSetup/data/projectile/T_SF_Bullet_9mm_BC.png,4,Modèle et textures de la cartouche 9mm Luger,"Fichiers fournis, auteur inconnu","Inconnue, à remplacer ou retirer",Lots 11 à 19,non
+Tools/AssetSetup/data/projectile/T_SF_Bullet_9mm_M.png,4,Modèle et textures de la cartouche 9mm Luger,"Fichiers fournis, auteur inconnu","Inconnue, à remplacer ou retirer",Lots 11 à 19,non
+Tools/AssetSetup/data/projectile/T_SF_Bullet_9mm_N.png,4,Modèle et textures de la cartouche 9mm Luger,"Fichiers fournis, auteur inconnu","Inconnue, à remplacer ou retirer",Lots 11 à 19,non
+Tools/AssetSetup/data/projectile/T_SF_Bullet_9mm_R.png,4,Modèle et textures de la cartouche 9mm Luger,"Fichiers fournis, auteur inconnu","Inconnue, à remplacer ou retirer",Lots 11 à 19,non
+Tools/AssetSetup/data/ui/T_UI_Weapon_AK47.png,4,Silhouette d'une arme d'origine inconnue,Tools/AssetSetup/ui_art,"Inconnue, à remplacer ou retirer",Lots 11 à 19,non
+Tools/AssetSetup/data/ui/T_UI_Weapon_AKS.png,4,Silhouette d'une arme d'origine inconnue,Tools/AssetSetup/ui_art,"Inconnue, à remplacer ou retirer",Lots 11 à 19,non

@@ -1,0 +1,1053 @@
+{
+ "lights": {
+  "Mezz_Light": {
+   "intensity": 18.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=243,R=231,A=255)"
+   },
+   "attenuation_radius": 700.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_00_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_01_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_02_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_03_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_04_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_05_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_06_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_07_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_08_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_09_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_10_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_11_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_12_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_13_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_14_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "WH_Lamp_15_Light": {
+   "intensity": 90.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=218,G=239,R=255,A=255)"
+   },
+   "attenuation_radius": 1500.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Office_W_Light": {
+   "intensity": 22.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=246,R=234,A=255)"
+   },
+   "attenuation_radius": 900.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Office_E_Light": {
+   "intensity": 22.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=246,R=234,A=255)"
+   },
+   "attenuation_radius": 900.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "LL_Flood_0": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=166,G=215,R=255,A=255)"
+   },
+   "attenuation_radius": 1800.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "LL_Flood_1": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=166,G=215,R=255,A=255)"
+   },
+   "attenuation_radius": 1800.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "LL_Flood_2": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=166,G=215,R=255,A=255)"
+   },
+   "attenuation_radius": 1800.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "LL_Flood_3": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=166,G=215,R=255,A=255)"
+   },
+   "attenuation_radius": 1800.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_UnderCatwalk_0": {
+   "intensity": 16.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=241,R=225,A=255)"
+   },
+   "attenuation_radius": 650.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_UnderCatwalk_1": {
+   "intensity": 16.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=241,R=225,A=255)"
+   },
+   "attenuation_radius": 650.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_UnderCatwalk_2": {
+   "intensity": 16.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=241,R=225,A=255)"
+   },
+   "attenuation_radius": 650.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_UnderCatwalk_3": {
+   "intensity": 16.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=241,R=225,A=255)"
+   },
+   "attenuation_radius": 650.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_WallLamp_0": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=241,R=229,A=255)"
+   },
+   "attenuation_radius": 1700.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_WallLamp_1": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=241,R=229,A=255)"
+   },
+   "attenuation_radius": 1700.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_WallLamp_2": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=241,R=229,A=255)"
+   },
+   "attenuation_radius": 1700.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_WallLamp_3": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=255,G=241,R=229,A=255)"
+   },
+   "attenuation_radius": 1700.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "RL_TankPlatform_Light": {
+   "intensity": 25.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=170,G=218,R=255,A=255)"
+   },
+   "attenuation_radius": 900.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Spawn_Team0_Light0": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=221,G=241,R=255,A=255)"
+   },
+   "attenuation_radius": 1300.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Spawn_Team0_Light1": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=221,G=241,R=255,A=255)"
+   },
+   "attenuation_radius": 1300.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Spawn_Team0_Light2": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=221,G=241,R=255,A=255)"
+   },
+   "attenuation_radius": 1300.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Spawn_Team1_Light0": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=221,G=241,R=255,A=255)"
+   },
+   "attenuation_radius": 1300.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Spawn_Team1_Light1": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=221,G=241,R=255,A=255)"
+   },
+   "attenuation_radius": 1300.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Spawn_Team1_Light2": {
+   "intensity": 70.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=221,G=241,R=255,A=255)"
+   },
+   "attenuation_radius": 1300.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Approach_W_DockLamp": {
+   "intensity": 60.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=179,G=225,R=255,A=255)"
+   },
+   "attenuation_radius": 1400.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Approach_E_DockLamp": {
+   "intensity": 60.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=179,G=225,R=255,A=255)"
+   },
+   "attenuation_radius": 1400.0,
+   "cast_shadows": true,
+   "volumetric_scattering_intensity": 1.0,
+   "source_radius": 10.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "LL_W_WallLampLight0": {
+   "intensity": 14.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=196,G=229,R=255,A=255)"
+   },
+   "attenuation_radius": 750.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 15.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "LL_W_WallLampLight1": {
+   "intensity": 14.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=196,G=229,R=255,A=255)"
+   },
+   "attenuation_radius": 750.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 15.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "LL_E_WallLampLight0": {
+   "intensity": 14.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=196,G=229,R=255,A=255)"
+   },
+   "attenuation_radius": 750.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 15.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "LL_E_WallLampLight1": {
+   "intensity": 14.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=196,G=229,R=255,A=255)"
+   },
+   "attenuation_radius": 750.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 15.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Mezz_Under_Fill_-1": {
+   "intensity": 10.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=211,G=237,R=255,A=255)"
+   },
+   "attenuation_radius": 650.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 15.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  },
+  "Mezz_Under_Fill_1": {
+   "intensity": 10.0,
+   "light_color": {
+    "__struct__": "Color",
+    "text": "(B=211,G=237,R=255,A=255)"
+   },
+   "attenuation_radius": 650.0,
+   "cast_shadows": false,
+   "volumetric_scattering_intensity": 0.0,
+   "source_radius": 15.0,
+   "use_temperature": false,
+   "temperature": 6500.0,
+   "indirect_lighting_intensity": 1.0,
+   "specular_scale": 1.0
+  }
+ },
+ "light_transforms": {
+  "Mezz_Light": [
+   0.0,
+   1380.0,
+   660.0
+  ],
+  "WH_Lamp_00_Light": [
+   -1800.0,
+   -700.0,
+   850.0
+  ],
+  "WH_Lamp_01_Light": [
+   -1800.0,
+   700.0,
+   850.0
+  ],
+  "WH_Lamp_02_Light": [
+   -1200.0,
+   -700.0,
+   850.0
+  ],
+  "WH_Lamp_03_Light": [
+   -1200.0,
+   700.0,
+   850.0
+  ],
+  "WH_Lamp_04_Light": [
+   -600.0,
+   -700.0,
+   850.0
+  ],
+  "WH_Lamp_05_Light": [
+   -600.0,
+   700.0,
+   850.0
+  ],
+  "WH_Lamp_06_Light": [
+   600.0,
+   -700.0,
+   850.0
+  ],
+  "WH_Lamp_07_Light": [
+   600.0,
+   700.0,
+   850.0
+  ],
+  "WH_Lamp_08_Light": [
+   1200.0,
+   -700.0,
+   850.0
+  ],
+  "WH_Lamp_09_Light": [
+   1200.0,
+   700.0,
+   850.0
+  ],
+  "WH_Lamp_10_Light": [
+   1800.0,
+   -700.0,
+   850.0
+  ],
+  "WH_Lamp_11_Light": [
+   1800.0,
+   700.0,
+   850.0
+  ],
+  "WH_Lamp_12_Light": [
+   -2400.0,
+   0.0,
+   850.0
+  ],
+  "WH_Lamp_13_Light": [
+   2400.0,
+   0.0,
+   850.0
+  ],
+  "WH_Lamp_14_Light": [
+   0.0,
+   -700.0,
+   850.0
+  ],
+  "WH_Lamp_15_Light": [
+   0.0,
+   700.0,
+   850.0
+  ],
+  "Office_W_Light": [
+   -300.0,
+   -2300.0,
+   290.0
+  ],
+  "Office_E_Light": [
+   300.0,
+   -2300.0,
+   290.0
+  ],
+  "LL_Flood_0": [
+   -1800.0,
+   -3160.0,
+   560.0
+  ],
+  "LL_Flood_1": [
+   -600.0,
+   -3160.0,
+   560.0
+  ],
+  "LL_Flood_2": [
+   600.0,
+   -3160.0,
+   560.0
+  ],
+  "LL_Flood_3": [
+   1800.0,
+   -3160.0,
+   560.0
+  ],
+  "RL_UnderCatwalk_0": [
+   -1800.0,
+   1640.0,
+   355.0
+  ],
+  "RL_UnderCatwalk_1": [
+   -600.0,
+   1640.0,
+   355.0
+  ],
+  "RL_UnderCatwalk_2": [
+   600.0,
+   1640.0,
+   355.0
+  ],
+  "RL_UnderCatwalk_3": [
+   1800.0,
+   1640.0,
+   355.0
+  ],
+  "RL_WallLamp_0": [
+   -2400.0,
+   3160.0,
+   620.0
+  ],
+  "RL_WallLamp_1": [
+   -1200.0,
+   3160.0,
+   620.0
+  ],
+  "RL_WallLamp_2": [
+   1200.0,
+   3160.0,
+   620.0
+  ],
+  "RL_WallLamp_3": [
+   2400.0,
+   3160.0,
+   620.0
+  ],
+  "RL_TankPlatform_Light": [
+   0.0,
+   3000.0,
+   700.0
+  ],
+  "Spawn_Team0_Light0": [
+   -4300.0,
+   -1000.0,
+   490.0
+  ],
+  "Spawn_Team0_Light1": [
+   -4300.0,
+   0.0,
+   490.0
+  ],
+  "Spawn_Team0_Light2": [
+   -4300.0,
+   1000.0,
+   490.0
+  ],
+  "Spawn_Team1_Light0": [
+   4300.0,
+   -1000.0,
+   490.0
+  ],
+  "Spawn_Team1_Light1": [
+   4300.0,
+   0.0,
+   490.0
+  ],
+  "Spawn_Team1_Light2": [
+   4300.0,
+   1000.0,
+   490.0
+  ],
+  "Approach_W_DockLamp": [
+   -2660.0,
+   0.0,
+   700.0
+  ],
+  "Approach_E_DockLamp": [
+   2660.0,
+   0.0,
+   700.0
+  ],
+  "LL_W_WallLampLight0": [
+   -1000.0,
+   -1580.0,
+   290.0
+  ],
+  "LL_W_WallLampLight1": [
+   -2450.0,
+   -1580.0,
+   290.0
+  ],
+  "LL_E_WallLampLight0": [
+   1000.0,
+   -1580.0,
+   290.0
+  ],
+  "LL_E_WallLampLight1": [
+   2450.0,
+   -1580.0,
+   290.0
+  ],
+  "Mezz_Under_Fill_-1": [
+   -280.0,
+   1330.0,
+   320.0
+  ],
+  "Mezz_Under_Fill_1": [
+   280.0,
+   1330.0,
+   320.0
+  ]
+ },
+ "sun": {
+  "intensity": 4.0,
+  "light_color": {
+   "__struct__": "Color",
+   "text": "(B=223,G=241,R=255,A=255)"
+  },
+  "light_source_angle": 1.0,
+  "volumetric_scattering_intensity": 1.0,
+  "cast_shadows": true
+ },
+ "sun_rotation": [
+  0.0,
+  -37.99999999999999,
+  58.00000000000001
+ ],
+ "sky": {
+  "intensity": 1.0,
+  "light_color": {
+   "__struct__": "Color",
+   "text": "(B=255,G=255,R=255,A=255)"
+  },
+  "volumetric_scattering_intensity": 1.0
+ },
+ "fog": {
+  "fog_density": 0.012000000104308128,
+  "fog_height_falloff": 0.15000000596046448,
+  "fog_inscattering_luminance": {
+   "__struct__": "LinearColor",
+   "text": "(R=0.000000,G=0.000000,B=0.000000,A=1.000000)"
+  },
+  "fog_max_opacity": 1.0,
+  "start_distance": 0.0,
+  "enable_volumetric_fog": true,
+  "volumetric_fog_scattering_distribution": 0.4000000059604645,
+  "volumetric_fog_albedo": {
+   "__struct__": "Color",
+   "text": "(B=255,G=255,R=255,A=255)"
+  },
+  "volumetric_fog_extinction_scale": 0.6000000238418579,
+  "volumetric_fog_distance": 6000.0,
+  "directional_inscattering_luminance": {
+   "__struct__": "LinearColor",
+   "text": "(R=0.000000,G=0.000000,B=0.000000,A=1.000000)"
+  },
+  "directional_inscattering_exponent": 4.0
+ },
+ "atmosphere": {
+  "mie_scattering_scale": 0.003996000159531832,
+  "mie_absorption_scale": 0.0004440000047907233,
+  "mie_anisotropy": 0.800000011920929,
+  "aerial_pespective_view_distance_scale": 1.0,
+  "multi_scattering_factor": 1.0,
+  "rayleigh_scattering_scale": 0.03310000151395798
+ },
+ "post_process": {
+  "bloom_intensity": [
+   true,
+   0.44999998807907104
+  ],
+  "vignette_intensity": [
+   true,
+   0.3499999940395355
+  ],
+  "color_saturation": [
+   true,
+   {
+    "__struct__": "Vector4",
+    "text": "(X=0.920000,Y=0.920000,Z=0.920000,W=1.000000)"
+   }
+  ],
+  "color_contrast": [
+   true,
+   {
+    "__struct__": "Vector4",
+    "text": "(X=1.060000,Y=1.060000,Z=1.060000,W=1.000000)"
+   }
+  ],
+  "color_gain_shadows": [
+   true,
+   {
+    "__struct__": "Vector4",
+    "text": "(X=0.960000,Y=1.000000,Z=1.060000,W=1.000000)"
+   }
+  ],
+  "color_gain_highlights": [
+   false,
+   {
+    "__struct__": "Vector4",
+    "text": "(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000)"
+   }
+  ],
+  "color_gamma": [
+   false,
+   {
+    "__struct__": "Vector4",
+    "text": "(X=1.000000,Y=1.000000,Z=1.000000,W=1.000000)"
+   }
+  ],
+  "auto_exposure_bias": [
+   false,
+   1.0
+  ],
+  "local_exposure_shadow_contrast_scale": [
+   false,
+   1.0
+  ],
+  "local_exposure_highlight_contrast_scale": [
+   false,
+   1.0
+  ],
+  "film_grain_intensity": [
+   false,
+   0.0
+  ],
+  "scene_fringe_intensity": [
+   true,
+   0.15000000596046448
+  ],
+  "white_temp": [
+   false,
+   6500.0
+  ],
+  "ambient_occlusion_intensity": [
+   false,
+   0.5
+  ]
+ }
+}

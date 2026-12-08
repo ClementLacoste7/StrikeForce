@@ -1,0 +1,63 @@
+# Unreal Engine build output, caches and local settings
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Packaged/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vs/
+.vscode/
+.idea/
+Config/DefaultEditorPerProjectUserSettings.ini
+Config/DefaultEditor.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# Third-party content: installed locally to build the full game, never committed
+# (see README, Build it yourself, and docs/LICENSES_AUDIT.md)
+Content/AdvancedLocomotionV4/
+Content/QuantumCharacter/
+Content/Environment/Warehouse/
+Content/Environment/MegaScan/
+Content/Environment/Quarry/
+Content/Characters/Mannequins/
+Content/Characters/Operators/FSB/
+Content/FirstPerson/
+Content/Input/
+Content/LevelPrototyping/
+Content/Variant_Horror/
+Content/Weapons/GrenadeLauncher/
+Content/Weapons/SMG/Pack/
+Content/Weapons/SMG/Animations/
+Content/Weapons/SR96/Pack/
+Content/Weapons/SR96/Animations/
+Content/__ExternalActors__/
+Content/__ExternalObjects__/
+Content/Variant_Shooter/*
+!Content/Variant_Shooter/Data/
+
+# Third-party files that sit next to project files
+Content/Characters/Traversal/A_*
+Content/Audio/*/Waves/SW_SON_*
+Content/Audio/UI/Waves/SW_SF_UI_Headshot.uasset
+Content/UI/Textures/Weapons/T_UI_Weapon_GrenadeLauncher.uasset
+Content/UI/Textures/Weapons/T_UI_Weapon_Rifle.uasset
+Content/UI/Textures/Weapons/T_UI_Weapon_SMG.uasset
+Content/UI/Textures/Weapons/T_UI_Weapon_SR96.uasset
+Content/Weapons/LMG/Meshes/SKM_SF_LMG_Rig.uasset
+Content/Weapons/Shotgun/Meshes/SKM_SF_Shotgun_Rig.uasset
+Content/Weapons/Pistol/Materials/MI_Weapon_Pistol.uasset
+Content/Weapons/Pistol/Meshes/*Pistol.uasset
+Content/Weapons/Pistol/Textures/T_Pistol_*
+Content/Weapons/Rifle/M_Weapon.uasset
+Content/Weapons/Rifle/Materials/M_*
+Content/Weapons/Rifle/Meshes/
+Content/Weapons/Rifle/Textures/

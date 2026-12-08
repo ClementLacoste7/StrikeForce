@@ -1,0 +1,22 @@
+{
+  "MatchStartTeam": "Match à mort par équipe. Éliminez l'ennemi.",
+  "MatchStartSolo": "Match à mort. Chacun pour soi.",
+  "MatchStartDomination": "Domination. Prenez et tenez les objectifs.",
+  "UavReady": "Drone de reconnaissance disponible.",
+  "AirstrikeReady": "Frappe aérienne disponible.",
+  "UavOnline": "Drone en ligne.",
+  "AirstrikeInbound": "Frappe aérienne en approche.",
+  "FlagCapturedA": "Objectif Alpha capturé.",
+  "FlagCapturedB": "Objectif Bravo capturé.",
+  "FlagCapturedC": "Objectif Charlie capturé.",
+  "FlagLostA": "L'ennemi tient l'objectif Alpha.",
+  "FlagLostB": "L'ennemi tient l'objectif Bravo.",
+  "FlagLostC": "L'ennemi tient l'objectif Charlie.",
+  "AllFlagsHeld": "Tous les objectifs sont à nous.",
+  "LeadTaken": "Nous prenons la tête.",
+  "LeadLost": "L'ennemi prend la tête.",
+  "LastMinute": "Plus qu'une minute.",
+  "Victory": "Victoire. Beau travail.",
+  "Defeat": "Défaite. Mission échouée.",
+  "Draw": "Égalité."
+}

@@ -1,0 +1,10 @@
+* text=auto
+*.uasset binary
+*.umap binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.wav binary
+*.fbx binary
+*.blend binary
+*.ttf binary
